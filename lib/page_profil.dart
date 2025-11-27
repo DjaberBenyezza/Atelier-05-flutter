@@ -5,24 +5,21 @@ class PageProfil extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(title: const Text("Page Profil")),
-        body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              const Text("Bienvenue sur la page Profil !"),
-              const SizedBox(height: 20),
-
-              ElevatedButton(
-                onPressed: () {
-                  Navigator.pop(context);
-                },
-                child: const Text("Retour à l'accueil"),
-              ),
-            ],
-          ),
+    return Scaffold(
+      appBar: AppBar(title: const Text("Page Profil")),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Text("Bienvenue sur la page Profil !"),
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pop(context);
+              },
+              child: const Text("Retour à l'accueil"),
+            ),
+          ],
         ),
       ),
     );
